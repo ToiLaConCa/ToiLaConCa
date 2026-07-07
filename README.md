@@ -36,7 +36,7 @@ I'm a **Software Engineering** student at **VNUK**, currently focused on buildin
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![x86 Assembly](https://img.shields.io/badge/x86_ASM-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+
 
 
 <div align="center">
