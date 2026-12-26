@@ -1,0 +1,80 @@
+{
+  "username": "ToiLaConCa",
+  "name": "FISH",
+  "role": "Software Engineering @ VNUK · Backend, Systems & Low-Level",
+  "subtitle": "Clean Code · Scalable Architecture · Active Learning & Feynman Technique",
+  "location": "Da Nang, Vietnam",
+  "photo": "profile/avatar.png",
+  "coreStack": [
+    "Java",
+    "x86 Assembly",
+    "Linux",
+    "Git"
+  ],
+  "projects": [
+    {
+      "name": "ANTLR-CLI",
+      "url": "https://github.com/ToiLaConCa/ANTLR-CLI",
+      "description": "Easier to use ANTLR CLI for Windows, Linux & macOS.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "tags": ["antlr4", "cli", "compiler"],
+      "stars": 1
+    },
+    {
+      "name": "java-basics",
+      "url": "https://github.com/ToiLaConCa/java-basics",
+      "description": "Java fundamentals practice: syntax, OOP, collections and core APIs.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "tags": ["java", "basics", "oop"],
+      "stars": 0
+    },
+    {
+      "name": "PracticeFinalPPCS",
+      "url": "https://github.com/ToiLaConCa/PracticeFinalPPCS",
+      "description": "5-day final exam prep for PPCS: C++ OOP, pointers, CFG grammars and parse trees.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "tags": ["cpp", "oop", "antlr"],
+      "stars": 0
+    },
+    {
+      "name": "cpp-shorts",
+      "url": "https://github.com/ToiLaConCa/cpp-shorts",
+      "description": "CLI that automates C++ YouTube Shorts: script, real compile, voice and video render.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["cpp", "cli", "youtube-shorts"],
+      "stars": 0
+    }
+  ],
+  "links": [
+    {
+      "id": "gmail",
+      "icon": "gmail",
+      "label": "catran2007se@gmail.com",
+      "url": "mailto:catran2007se@gmail.com"
+    }
+  ],
+  "footer": {
+    "command": "$ git push origin main",
+    "tagline": "Engineering the future, one commit at a time."
+  },
+  "colors": {
+    "light": {
+      "card": "#F3FAF5",
+      "border": "#CFE8D6",
+      "text": "#0B1F12",
+      "secondary": "#4F705B",
+      "squares": ["#E2EFE6", "#A7E3B8", "#4CC96E", "#16A34A", "#0D6E32"]
+    },
+    "dark": {
+      "card": "#0A120D",
+      "border": "#1A2E22",
+      "text": "#EEF9F1",
+      "secondary": "#84A991",
+      "squares": ["#132219", "#0E4429", "#006D32", "#1FB954", "#00FF41"]
+    }
+  }
+}

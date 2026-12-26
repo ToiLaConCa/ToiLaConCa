@@ -1,49 +1,19 @@
-<div align="center">
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="FISH — Software Engineering @ VNUK · Backend, Systems &amp; Low-Level" src="profile/cards/header-light.svg" width="100%"></picture></p>
 
-```
- ______ ______ ______  _____ _    _ 
-|  ____|  ____|  ____|/ ____| |  | |
-| |__  | |__  | |__  | (___ | |__| |
-|  __| |  __| |  __|  \___ \|  __  |
-| |    | |____| |____ ____) | |  | |
-|_|    |______|______|_____/|_|  |_|
-```
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/commits-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/commits-light.svg"><img alt="Recent public Git commits" src="profile/cards/commits-light.svg" width="100%"></picture></p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=500&lines=Software+Engineering+%40+VNUK;Backend+%26+Systems+Enthusiast;Clean+Code+%7C+Scalable+Architecture;Always+Learning%2C+Always+Building" alt="Typing SVG" />
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img alt="Core stack and GitHub languages" src="profile/cards/stack-light.svg" width="100%"></picture></p>
 
-</div>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="GitHub statistics" src="profile/cards/stats-light.svg" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img alt="Language breakdown" src="profile/cards/languages-light.svg" width="49%"></picture></p>
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img alt="Contribution calendar and streak" src="profile/cards/streak-light.svg" width="100%"></picture></p>
 
-<img align="right" src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="280" />
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-header-light.svg"><img alt="Projects section header" src="profile/cards/projects-header-light.svg" width="100%"></picture></p>
 
-### Hi there 👋 I'm **Fish**
+<p align="center"><a href="https://github.com/ToiLaConCa/ANTLR-CLI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-0-light.svg"><img alt="ANTLR-CLI — Easier to use ANTLR CLI for Windows, Linux &amp; macOS." src="profile/cards/project-0-light.svg" width="49%"></picture></a> <a href="https://github.com/ToiLaConCa/java-basics"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img alt="java-basics — Java fundamentals practice: syntax, OOP, collections and core APIs." src="profile/cards/project-1-light.svg" width="49%"></picture></a></p>
 
-I'm a **Software Engineering** student at **VNUK**, currently focused on building robust technical foundations and mastering efficient engineering practices. My primary goal is to continuously improve my **logical problem-solving skills** and deepen my understanding of **clean, scalable code architecture**.
+<p align="center"><a href="https://github.com/ToiLaConCa/PracticeFinalPPCS"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img alt="PracticeFinalPPCS — 5-day final exam prep for PPCS: C++ OOP, pointers, CFG grammars and parse trees." src="profile/cards/project-2-light.svg" width="49%"></picture></a> <a href="https://github.com/ToiLaConCa/cpp-shorts"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img alt="cpp-shorts — CLI that automates C++ YouTube Shorts: script, real compile, voice and video render." src="profile/cards/project-3-light.svg" width="49%"></picture></a></p>
 
-- 🔭 **Focus:** Mastering Software Engineering fundamentals and building scalable applications
-- 🌱 **Learning Strategy:** Active Learning · Feynman Technique · Problem-First approach
-- 🏗️ **Interests:** Backend Development · Systems Architecture · Low-level Programming
+<p align="center"><a href="mailto:catran2007se@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-0-light.svg"><img alt="gmail: catran2007se@gmail.com" src="profile/cards/link-0-light.svg" width="100%"></picture></a></p>
 
-<br clear="right"/>
-
----
-
-### 🛠️ Tech Stack
-
-<div align="left">
-
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![x86 Assembly](https://img.shields.io/badge/x86_ASM-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
-
-
-
-<div align="center">
-
-```
-
-Engineering the future, one commit at a time.
-```
-
-</div>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img alt="Engineering the future, one commit at a time." src="profile/cards/footer-light.svg" width="100%"></picture></p>
