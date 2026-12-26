@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="FISH — Software Engineering @ VNUK · Learning Backend, Systems &amp; Low-Level" src="profile/cards/header-light.svg" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="FISH — Software Engineering @ VNUK · Learning Backend" src="profile/cards/header-light.svg" width="100%"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/commits-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/commits-light.svg"><img alt="Recent public Git commits" src="profile/cards/commits-light.svg" width="100%"></picture></p>
 
